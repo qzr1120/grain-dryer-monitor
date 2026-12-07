@@ -1,0 +1,17 @@
+# 本机真实配置
+/inc/local_config.h
+.env
+
+# Qt Creator 个人设置和构建目录
+*.pro.user*
+/qt_ui/build/
+/qt_ui/build-*/
+/build-*/
+.qmake.stash
+
+# 编译产物
+*.o
+*_arm
+moc_*.cpp
+qrc_*.cpp
+ui_*.h

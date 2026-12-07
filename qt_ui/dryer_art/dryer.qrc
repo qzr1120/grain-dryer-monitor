@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>grain-dryer.png</file>
+        <file>monitor-dryer-naiwa.png</file>
+    </qresource>
+</RCC>
